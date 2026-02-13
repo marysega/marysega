@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Maryse 👋
 
-<!--
-**marysega/marysega** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering student in Computer Science (Sup Galilée / Sorbonne Paris Nord)  
+📌 Looking for an internship **Data / Cybersecurity** — **May to August (2–4 months)**  
+🛠️ Python • SQL • Linux • Algorithms • Systems & Networks
 
-Here are some ideas to get you started:
+## Focus
+- Data: SQL + analysis pipelines, clean results & documentation
+- Cyber: Linux basics, networking foundations, security write-ups
+- Reproducible repos: clear README, how to run, examples
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects (in progress)
+- **Algorithms / Optimization (C)** — path optimization, performance notes
+- **Crypto basics (C/Python)** — classical crypto + small write-ups
+- **Academic projects** repackaged with clean structure & documentation
+
+## Tech
+**Python, SQL, Linux**, C/C++, Java, Git/GitHub
+
+## Contact
+- Email: goehakuemaryse@hotmail.com
+- LinkedIn: www.linkedin.com/in/maryse-goeh-akue-6b875723b
