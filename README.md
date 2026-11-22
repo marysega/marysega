@@ -1,7 +1,6 @@
 # Hi, I'm Maryse 
 
  Engineering student in Computer Science (Sup Galilée / Sorbonne Paris Nord)  
- Looking for an internship **Data / Cybersecurity** — **May to August (2–4 months)**  
  Python • SQL • Linux • Algorithms • Systems & Networks
 
 ## Focus
